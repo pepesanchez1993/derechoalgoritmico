@@ -1,0 +1,37 @@
+# Publica las páginas completas de los posts programados.
+# Cada mañana (hacia las 9:07 en invierno y las 10:07 en verano, hora de Madrid) GitHub ejecuta
+# herramientas/generar-paginas.py en sus servidores, sin necesidad de tener el ordenador encendido.
+# Si algún post ha pasado su fecha de visible_desde, su página p/<slug>.html pasa a ser completa,
+# entra en sitemap.xml y se sube a la web. Si no ha cambiado nada, no hace ningún commit.
+# También se puede lanzar a mano desde la pestaña Actions de GitHub («Run workflow»).
+name: Publicar posts programados
+
+on:
+  schedule:
+    - cron: "7 8 * * *"   # 08:07 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generar páginas y sitemap
+        run: python3 herramientas/generar-paginas.py
+
+      - name: Subir si ha cambiado algo (sin contar la fecha del sitemap)
+        run: |
+          git add -A p sitemap.xml robots.txt
+          # Las fechas <lastmod> del sitemap cambian cada día: no cuentan como cambio real.
+          if git diff --cached --quiet -I'<lastmod>'; then
+            echo "Ningún post nuevo que activar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Posts programados: páginas completas y sitemap"
+          git push
