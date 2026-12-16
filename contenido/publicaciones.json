@@ -303,5 +303,61 @@
     "enlace": "",
     "nota": "",
     "estado": "publicado"
+  },
+  {
+    "tipo": "en_prensa",
+    "anio": 2027,
+    "titulo": "Reconstruyendo la transparencia multidimensional de la IA agéntica",
+    "medio": "En FODERTICS 15.0. Comares, Granada",
+    "nota": "capítulo, publicación prevista en 2027"
+  },
+  {
+    "tipo": "en_prensa",
+    "anio": 2027,
+    "titulo": "Mujeres rurales invisibles en los datos: el espacio europeo de datos de salud y la cohesión territorial con perspectiva de género",
+    "medio": "En Gobernanza territorial con perspectiva de género: desafíos y propuestas de futuro. Dykinson, Madrid",
+    "nota": "capítulo, publicación prevista en 2027"
+  },
+  {
+    "tipo": "en_prensa",
+    "anio": 2027,
+    "titulo": "Transparencia algorítmica y tutela de las víctimas de violencia de género en el medio rural. Un ensayo sobre el test agéntico (de constitucionalidad) (con A. T. Sánchez de Vega García)",
+    "medio": "En Gobernanza territorial con perspectiva de género: desafíos y propuestas de futuro. Dykinson, Madrid",
+    "nota": "capítulo, publicación prevista en 2027"
+  },
+  {
+    "tipo": "en_prensa",
+    "anio": 2027,
+    "titulo": "Integración de la IA agéntica para el cuidado integral, autónomo y digno de las personas mayores: el proyecto «acompañIA»",
+    "medio": "En Rural Renaissance: gobernanza territorial y planificación estratégica. Colex, A Coruña",
+    "nota": "capítulo, publicación prevista en 2027"
+  },
+  {
+    "tipo": "en_prensa",
+    "anio": 2027,
+    "titulo": "Fronteras administrativas y desigualdad de derechos: la regresividad territorial en el acceso a los servicios públicos digitales (con A. T. Sánchez de Vega García)",
+    "medio": "En Rural Renaissance: gobernanza territorial y planificación estratégica. Colex, A Coruña",
+    "nota": "capítulo, publicación prevista en 2027"
+  },
+  {
+    "tipo": "en_prensa",
+    "anio": 2027,
+    "titulo": "Claude Code en la enseñanza del Derecho: una prueba piloto entre la simulación y los límites del AI Act",
+    "medio": "En la obra colectiva del Congreso Internacional sobre Docencia Jurídica Universitaria: Métodos, Evaluación y Nuevas Tecnologías. Publicacions de la Universitat de València",
+    "nota": "capítulo, publicación prevista en 2027"
+  },
+  {
+    "tipo": "en_prensa",
+    "anio": 2027,
+    "titulo": "La caja negra y la toga: transparencia algorítmica y perfilado del juez en la justicia española",
+    "medio": "En la obra colectiva del Congreso Internacional «La transversalidad de una Justicia sin horizontes». Colex, A Coruña",
+    "nota": "capítulo, publicación prevista en 2027"
+  },
+  {
+    "tipo": "en_prensa",
+    "anio": 2027,
+    "titulo": "Demasiado único para ser anónimo: enfermedades raras y territorio rural ante la k-anonimidad",
+    "medio": "En Actas del II Simposio Internacional en IA aplicada al Reto Demográfico. Cátedra DemIA, Universidad de Salamanca",
+    "nota": "actas, publicación prevista en 2027"
   }
 ]

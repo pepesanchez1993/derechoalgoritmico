@@ -127,7 +127,7 @@
   var pubs = [], tipoSel = 'todos';
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
   function enlaceDe(e) { if (!e) return ''; if (e.indexOf('doi:') === 0) return 'https://doi.org/' + e.slice(4); if (e.indexOf('dialnet:') === 0) return 'https://dialnet.unirioja.es/servlet/articulo?codigo=' + e.slice(8); return e; }
-  function cita(p) { return 'Sánchez Hernández, J. (' + p.anio + '). ' + p.titulo + '. ' + p.medio + '.' + (p.enlace && p.enlace.indexOf('doi:') === 0 ? ' https://doi.org/' + p.enlace.slice(4) : ''); }
+  function cita(p) { return 'Sánchez Hernández, J. (' + (p.tipo === 'en_prensa' ? 'en prensa' : p.anio) + '). ' + p.titulo + '. ' + p.medio + '.' + (p.enlace && p.enlace.indexOf('doi:') === 0 ? ' https://doi.org/' + p.enlace.slice(4) : ''); }
   function pintarPubs() {
     var cont = $('#lista-pubs'); if (!cont) return;
     var t = (($('#buscar-pubs') || {}).value || '').toLowerCase(), an = ($('#anio-pubs') || {}).value || '';
